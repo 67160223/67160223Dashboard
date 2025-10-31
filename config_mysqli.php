@@ -1,9 +1,9 @@
 <?php
 // *** แก้ค่าตามเครื่องคุณ ***
 const DB_HOST = 'localhost';
-const DB_NAME = 's67160205';
-const DB_USER = 's67160205';
-const DB_PASS = 'C2t6vBKm';
+const DB_NAME = 's67160223';
+const DB_USER = 's67160223';
+const DB_PASS = 'k4xAcGE4';
 const DB_CHARSET = 'utf8mb4';
 
 // ตั้งค่า session ให้ปลอดภัยขึ้น
